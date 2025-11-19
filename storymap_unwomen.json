@@ -1,0 +1,283 @@
+{
+  "width": "100%",
+  "height": "600",
+  "storymap": {
+    "language": "fr",
+    "map_type": "osm:standard",
+    "map_as_image": false,
+    "call_to_action": true,
+    "call_to_action_text": "Explorer le portefeuille régional",
+    "slides": [
+      {
+        "type": "overview",
+        "text": {
+          "headline": "Projet UN Women – Portefeuille Régional",
+          "text": "Couverture Afrique de l’Ouest et du Centre.<br>Total projets: 4"
+        },
+        "location": {
+          "name": "Afrique de l’Ouest",
+          "lat": 10,
+          "lon": 0,
+          "zoom": 3
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Vue d’ensemble du portefeuille régional",
+          "credit": "UN Women / Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Benin – Interventions UN Women",
+          "text": "MUSKOKA : La santé et le bien-être des femmes, des enfants, des nouveau-nés, des adolescents et des jeunes. "
+        },
+        "location": {
+          "name": "Benin",
+          "lat": 6.4969,
+          "lon": 2.6289,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Cote d'Ivoire – Interventions UN Women",
+          "text": "MUSKOKA : La santé et le bien-être des femmes, des enfants, des nouveau-nés, des adolescents et des jeunes. "
+        },
+        "location": {
+          "name": "Cote d'Ivoire",
+          "lat": 5.3453,
+          "lon": -4.0244,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Guinée – Interventions UN Women",
+          "text": "MUSKOKA : La santé et le bien-être des femmes, des enfants, des nouveau-nés, des adolescents et des jeunes. "
+        },
+        "location": {
+          "name": "Guinée",
+          "lat": 9.6412,
+          "lon": -13.5784,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Sénégal – Interventions UN Women",
+          "text": "MUSKOKA : La santé et le bien-être des femmes, des enfants, des nouveau-nés, des adolescents et des jeunes. <br>A.C.T. pour mettre fin à la violence contre les femmes (plaidoyer, création de coalitions et action féministe transformatrice pour mettre fin à la violence contre les femmes)"
+        },
+        "location": {
+          "name": "Sénégal",
+          "lat": 14.6937,
+          "lon": -17.4441,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Tchad – Interventions UN Women",
+          "text": "MUSKOKA : La santé et le bien-être des femmes, des enfants, des nouveau-nés, des adolescents et des jeunes. <br>A.C.T. pour mettre fin à la violence contre les femmes (plaidoyer, création de coalitions et action féministe transformatrice pour mettre fin à la violence contre les femmes)<br>Projet visant à renforcer les capacités des organisations féminines et à créer un mouvement féminin puissant en faveur de la paix dans la région du Sahel."
+        },
+        "location": {
+          "name": "Tchad",
+          "lat": 12.1348,
+          "lon": 15.0557,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Mali – Interventions UN Women",
+          "text": "A.C.T. pour mettre fin à la violence contre les femmes (plaidoyer, création de coalitions et action féministe transformatrice pour mettre fin à la violence contre les femmes)<br>Projet visant à renforcer les capacités des organisations féminines et à créer un mouvement féminin puissant en faveur de la paix dans la région du Sahel."
+        },
+        "location": {
+          "name": "Mali",
+          "lat": 12.6392,
+          "lon": -8.0029,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Niger – Interventions UN Women",
+          "text": "A.C.T. pour mettre fin à la violence contre les femmes (plaidoyer, création de coalitions et action féministe transformatrice pour mettre fin à la violence contre les femmes)<br>Projet visant à renforcer les capacités des organisations féminines et à créer un mouvement féminin puissant en faveur de la paix dans la région du Sahel."
+        },
+        "location": {
+          "name": "Niger",
+          "lat": 13.5127,
+          "lon": 2.1126,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Cameroun – Interventions UN Women",
+          "text": "A.C.T. pour mettre fin à la violence contre les femmes (plaidoyer, création de coalitions et action féministe transformatrice pour mettre fin à la violence contre les femmes)"
+        },
+        "location": {
+          "name": "Cameroun",
+          "lat": 3.848,
+          "lon": 11.5021,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Centrafrique – Interventions UN Women",
+          "text": "A.C.T. pour mettre fin à la violence contre les femmes (plaidoyer, création de coalitions et action féministe transformatrice pour mettre fin à la violence contre les femmes)"
+        },
+        "location": {
+          "name": "Centrafrique",
+          "lat": 4.3947,
+          "lon": 18.5582,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Mauritania – Interventions UN Women",
+          "text": "Projet visant à renforcer les capacités des organisations féminines et à créer un mouvement féminin puissant en faveur de la paix dans la région du Sahel."
+        },
+        "location": {
+          "name": "Mauritania",
+          "lat": 18.0735,
+          "lon": -15.9582,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Burkina Faso – Interventions UN Women",
+          "text": "Projet visant à renforcer les capacités des organisations féminines et à créer un mouvement féminin puissant en faveur de la paix dans la région du Sahel."
+        },
+        "location": {
+          "name": "Burkina Faso",
+          "lat": 12.3657,
+          "lon": -1.5339,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "Ghana – Interventions UN Women",
+          "text": "Autonomisation économique, résilience et  esprit d'entreprise dans l'économie verte au Ghana"
+        },
+        "location": {
+          "name": "Ghana",
+          "lat": 5.6037,
+          "lon": -0.187,
+          "zoom": 5
+        },
+        "media": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Africa_satellite_orthographic.jpg",
+          "caption": "Carte de l’Afrique",
+          "credit": "Wikimedia Commons"
+        }
+      },
+      {
+        "text": {
+          "headline": "MUSKOKA : La santé et le bien-être des femmes, des enfants, des nouveau-nés, des adolescents et des jeunes. ",
+          "text": "Améliorer la santé et le bien-être des femmes, des enfants, des nouveau-nés, des adolescents et des jeunes, et mettre fin aux décès évitables.<br>Budget: 1,000,000"
+        },
+        "location": {
+          "name": "Afrique",
+          "lat": 10,
+          "lon": 0,
+          "zoom": 3
+        }
+      },
+      {
+        "text": {
+          "headline": "A.C.T. pour mettre fin à la violence contre les femmes (plaidoyer, création de coalitions et action féministe transformatrice pour mettre fin à la violence contre les femmes)",
+          "text": "Le programme A.C.T (Advocacy, Coalition Building and Transformative Feminist Action to End Violence against Women) a été développé par l'UE et ONU Femmes afin d'accélérer les efforts visant à éliminer toutes les formes de violence à l'égard des femmes et des filles (VAFG) en mettant l'accent sur le renforcement de la création de coalitions, du réseautage, du leadership et de la résilience des mouvements féministes mondiaux et régionaux de défense des droits des femmes, ainsi que sur l'intensification et l'amélioration des actions de plaidoyer, des campagnes et de l'élaboration de politiques visant à mettre fin à la violence à l'égard des femmes et des filles (EVAW) grâce à des partenariats et des coalitions multipartites.<br>Budget: 1,000,000"
+        },
+        "location": {
+          "name": "Afrique",
+          "lat": 10,
+          "lon": 0,
+          "zoom": 3
+        }
+      },
+      {
+        "text": {
+          "headline": "Projet visant à renforcer les capacités des organisations féminines et à créer un mouvement féminin puissant en faveur de la paix dans la région du Sahel.",
+          "text": "Le projet vise à contribuer à ce que les organisations de femmes et les femmes soient entendues et influencent de manière proactive les processus de sécurité et de paix dans les pays du G5 Sahel. Plus précisément, l'objectif général consiste à ce que les organisations de femmes influencent de manière stratégique les processus de paix et les infrastructures clés pour la paix dans la région, tout en participant à la définition des priorités et à la prise de décisions en matière de paix et de sécurité aux niveaux national et régional.<br>Budget: 1,000,000"
+        },
+        "location": {
+          "name": "Afrique",
+          "lat": 10,
+          "lon": 0,
+          "zoom": 3
+        }
+      },
+      {
+        "text": {
+          "headline": "Autonomisation économique, résilience et  esprit d'entreprise dans l'économie verte au Ghana",
+          "text": "Améliorer la capacité des principales parties prenantes aux niveaux mondial, régional et national à comprendre les priorités en matière d'égalité des sexes et d'autonomisation des femmes dans les processus de transition vers une économie verte, et à formuler, mettre en œuvre et suivre des politiques et stratégies de transition verte sensibles au genre. Ce projet devrait contribuer à améliorer les revenus, l'accès à un travail décent et l'autonomie économique des femmes en Afrique occidentale et centrale. Ainsi, du côté de l'offre, les interventions viseront principalement à garantir que les lois et politiques relatives à l'économie verte soient conçues et mises en œuvre de manière à tenir compte des questions de genre. Du côté de la demande, le projet s'attachera à faire en sorte que les défenseurs disposent des connaissances et des compétences nécessaires pour promouvoir les priorités nationales en matière d'égalité des sexes et d'économie verte, et que les entreprises dirigées par des femmes disposent des informations et des capacités nécessaires pour accéder au financement vert afin de développer leur activité économique dans l'économie verte.<br>Budget: 1,000,000"
+        },
+        "location": {
+          "name": "Afrique",
+          "lat": 10,
+          "lon": 0,
+          "zoom": 3
+        }
+      }
+    ]
+  }
+}
